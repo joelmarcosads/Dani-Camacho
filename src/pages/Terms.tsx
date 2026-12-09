@@ -1,6 +1,6 @@
 export function Terms() {
   return (
-    <main className="pt-32 pb-20 px-6 max-w-4xl mx-auto text-brand-900 bg-pearl-100 min-h-[70vh]">
+    <main id="conteudo" className="pt-12 pb-20 px-6 max-w-4xl mx-auto text-brand-900 bg-pearl-100 min-h-[70vh]">
       <h1 className="text-4xl md:text-5xl font-serif mb-8 text-brand-900">Termos de Uso</h1>
       
       <div className="space-y-6 text-lg font-light leading-relaxed text-brand-900/80">

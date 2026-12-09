@@ -1,132 +1,151 @@
-export const seoData = {
-  title: "Massoterapia e Ventosas Premium em Itaboraí - RJ | Daniele Camacho",
-  description: "As melhores técnicas de Massoterapia e Ventosas em Itaboraí. Restaure seu corpo e mente com Daniele Camacho. Agende seu atendimento exclusivo."
-};
+import { SITE, DEFAULT_WA_MESSAGE } from './seo/site';
+import { homeFaq } from './seo/content';
 
 export const heroData = {
-  imageAlt: "Clínica de Massoterapia e Ventosaterapia Premium em Itaboraí",
-  h1: "Restauração Profunda e Alívio Exclusivo da Dor em Itaboraí",
-  subtitle: "O estresse urbano e a falta de tempo não precisam definir o seu corpo. Invista na sua saúde com terapias de alto padrão e recupere sua vitalidade hoje.",
-  ctaText: "Reservar Atendimento Exclusivo",
-  whatsappNumber: "5521992994092",
-  phoneDisplay: "(21) 99299-4092"
+  imageAlt: '',
+  badge: 'Massoterapeuta em Itaboraí',
+  h1: 'Massoterapia e Ventosaterapia em Itaboraí - RJ',
+  subtitle:
+    'Alívio da tensão muscular e do estresse com atendimento individual e reservado. Agende sua sessão com a Daniele Camacho.',
+  ctaText: 'Agendar pelo WhatsApp',
+  whatsappNumber: SITE.whatsapp,
+  phoneDisplay: SITE.phoneDisplay,
+  waMessage: DEFAULT_WA_MESSAGE,
 };
 
-export const servicesData = [
-  { 
-    id: 'liberacao-miofascial', 
-    title: 'Liberação Miofascial', 
-    description: 'Restauração muscular profunda. Desfaz nódulos de tensão e devolve a máxima mobilidade ao seu corpo.' 
+export interface ServiceCard {
+  id: string;
+  title: string;
+  description: string;
+  /** página própria do serviço (quando existir) */
+  href?: string;
+}
+
+export const servicesData: ServiceCard[] = [
+  {
+    id: 'liberacao-miofascial',
+    title: 'Liberação Miofascial',
+    description: 'Técnica manual de pressão sustentada para soltar áreas de tensão e rigidez e favorecer a mobilidade.',
+    href: '/liberacao-miofascial-itaborai',
   },
-  { 
-    id: 'massagem-relaxante', 
-    title: 'Massagem Relaxante', 
-    description: 'Alívio imediato do estresse urbano. Proporciona um desligamento total e renovação da energia mental.' 
+  {
+    id: 'massagem-relaxante',
+    title: 'Massagem Relaxante',
+    description: 'Manobras suaves e ritmadas para aliviar o estresse do dia a dia e proporcionar uma pausa de bem-estar.',
+    href: '/massagem-relaxante-itaborai',
   },
-  { 
-    id: 'massagem-terapeutica', 
-    title: 'Massagem Terapêutica', 
-    description: 'Foco cirúrgico no tratamento de dores. Um protocolo avançado para reabilitação e correção postural.' 
+  {
+    id: 'massagem-terapeutica',
+    title: 'Massagem Terapêutica',
+    description: 'Técnicas focadas em queixas específicas, como tensão e sobrecarga muscular, após avaliação individual.',
+    href: '/massagem-terapeutica-itaborai',
   },
-  { 
-    id: 'pedras-quentes', 
-    title: 'Massagem com Pedras Quentes', 
-    description: 'Relaxamento termal de alto padrão. O calor penetra nos músculos, dissipando toda a tensão acumulada.' 
+  {
+    id: 'pedras-quentes',
+    title: 'Massagem com Pedras Quentes',
+    description: 'O calor das pedras somado às manobras de massagem para relaxar a musculatura.',
+    href: '/massagem-pedras-quentes-itaborai',
   },
-  { 
-    id: 'drenagem-linfatica', 
-    title: 'Drenagem Linfática', 
-    description: 'Purificação e desintoxicação corporal. Reduz medidas, elimina inchaços e revitaliza completamente o seu sistema.' 
+  {
+    id: 'drenagem-linfatica',
+    title: 'Drenagem Linfática',
+    description: 'Toques leves e ritmados que acompanham o sistema linfático e trazem sensação de leveza.',
+    href: '/drenagem-linfatica-itaborai',
   },
-  { 
-    id: 'ventosaterapia', 
-    title: 'Ventosaterapia', 
-    description: 'Oxigenação tecidual acelerada. Técnica milenar otimizada para combater inflamações e fadiga crônica.' 
+  {
+    id: 'ventosaterapia',
+    title: 'Ventosaterapia',
+    description: 'Sucção suave sobre a pele para estimular a circulação local e soltar a musculatura.',
+    href: '/ventosaterapia-itaborai',
   },
-  { 
-    id: 'auriculoterapia', 
-    title: 'Auriculoterapia', 
-    description: 'Reequilíbrio de todo o sistema nervoso a partir de pontos reflexos premium. Trata ansiedade e distúrbios do sono.' 
+  {
+    id: 'auriculoterapia',
+    title: 'Auriculoterapia',
+    description: 'Estímulo de pontos da orelha, sem agulhas, como apoio ao relaxamento e ao bem-estar.',
+    href: '/auriculoterapia-itaborai',
   },
-  { 
-    id: 'dry-needling', 
-    title: 'Dry Needling', 
-    description: 'Intervenção precisa e imediata em pontos gatilho. Resultados ultra rápidos para dores agudas e contraturas.' 
+  {
+    id: 'dry-needling',
+    title: 'Dry Needling',
+    description: 'Técnica com agulhas finas aplicada em pontos de tensão muscular, realizada após avaliação individual.',
   },
-  { 
-    id: 'massagem-ventosas', 
-    title: 'Massagem com Ventosas', 
-    description: 'A junção primorosa do relaxamento mecânico com o vácuo dinâmico. Experiência máxima de soltura miofascial.' 
-  }
+  {
+    id: 'massagem-ventosas',
+    title: 'Massagem com Ventosas',
+    description: 'Ventosas deslizantes com óleo, que combinam sucção e movimento para soltar a musculatura.',
+    href: '/ventosaterapia-itaborai',
+  },
 ];
 
 export const neuromarketingData = {
-  authorityTitle: "Prazer, Daniele Camacho!",
-  authoritySubtitle: "Especialista em Saúde Integrativa e Bem-Estar Corporal",
-  authorityText: "Sou uma profissional de saúde e bem-estar qualificada, dedicada a transformar a sua qualidade de vida através do toque.",
-  authorityText2: "Com formação técnica obrigatória e especializada, utilizo métodos avançados para aplicar massagens terapêuticas, relaxantes e estéticas tradicionais. Não sigo fórmulas prontas: cada atendimento é moldado sob medida para aliviar as dores e necessidades específicas do seu corpo.",
-  authorityText3: "Conduzo meu trabalho com muito amor, carinho e total dedicação para proporcionar a você um momento único de renovação profunda, saúde e equilíbrio.",
-  image: "/daniele.jpg"
+  authorityTitle: 'Prazer, Daniele Camacho!',
+  authoritySubtitle: 'Massoterapeuta em Itaboraí',
+  authorityText:
+    'Sou massoterapeuta e dedico meu trabalho ao seu bem-estar, transformando a sua qualidade de vida através do toque.',
+  authorityText2:
+    'Com formação técnica e especializada, aplico massagens terapêuticas e relaxantes e técnicas integrativas, como ventosaterapia e liberação miofascial. Não sigo fórmulas prontas: cada atendimento é pensado para as necessidades do seu corpo.',
+  authorityText3:
+    'Conduzo meu trabalho com carinho e dedicação, para que cada sessão seja um momento de pausa, cuidado e equilíbrio.',
 };
 
-export const faqData = [
-  { 
-    question: "Quais os diferenciais da Ventosaterapia em um atendimento premium?", 
-    answer: "A ventosaterapia de alto padrão é aplicada utilizando um mapeamento preciso dos seus pontos de tensão, buscando oxigenar a fáscia e os músculos profundos, promovendo o fim da inflamação de forma mais rápida e relaxante." 
-  },
-  { 
-    question: "A Liberação Miofascial é indicada para quem sofre com o estresse em Itaboraí?", 
-    answer: "Sim, absolutamente. A rotina acelerada gera couraças musculares e a Liberação Miofascial atua diretamente desfazendo esses bloqueios e restaurando a postura saudável com técnica refinada e toque assertivo." 
-  },
-  { 
-    question: "Com que frequência devo realizar a Massagem Terapêutica como investimento na minha saúde?", 
-    answer: "Para um tratamento eficaz e manutenção duradoura da qualidade de vida, aconselha-se uma frequência semanal ou quinzenal, adaptada após uma avaliação criteriosa do seu quadro." 
-  }
-];
+export const faqData = homeFaq.map((f) => ({ question: f.q, answer: f.a }));
 
 export const promoData = {
-  title: "Cuide da sua saúde & bem-estar",
-  subtitle: "Massagem Terapêutica para Mulheres",
-  description: "Uma experiência completa de renovação física e mental, desenhada exclusivamente para as necessidades do corpo feminino.",
-  offerImage: "/hot_stone_massage.jpg",
-  badges: [
-    "Atendimento Exclusivo e Especializado",
-    "Resultados e Alívio nas Primeiras Sessões"
-  ],
-  comboTitle: "PRINCIPAIS BENEFÍCIOS",
-  comboSubtitle: "TRANSFORMAÇÃO",
-  comboDisclaimer: "TÉCNICAS INTEGRADAS",
+  title: 'Cuide da sua saúde & bem-estar',
+  subtitle: 'Massagem Terapêutica para Mulheres',
+  description:
+    'Uma experiência de renovação física e mental, pensada para as necessidades do corpo feminino.',
+  comboTitle: 'PRINCIPAIS BENEFÍCIOS',
+  comboSubtitle: 'BEM-ESTAR',
+  comboDisclaimer: 'TÉCNICAS INTEGRADAS',
   benefits: [
-    "Alívio profundo do Estresse e Ansiedade",
-    "Auxílio no Equilíbrio Hormonal",
-    "Melhora significativa da Qualidade do Sono",
-    "Aumento contínuo da Energia e Bem-Estar"
+    'Momento de pausa e relaxamento profundo',
+    'Alívio da tensão muscular do dia a dia',
+    'Atendimento individual e reservado',
+    'Sensação de leveza e bem-estar',
   ],
-  footerText: "Invista na pessoa mais importante da sua vida: você mesma.",
-  urgency: "HORÁRIOS SELECIONADOS EM ITABORAÍ - RJ"
+  badges: ['Atendimento individual e reservado', 'Avaliação antes de cada sessão'],
+  urgency: 'AGENDAMENTO PELO WHATSAPP · ITABORAÍ - RJ',
 };
 
+export const howItWorks = [
+  {
+    title: 'Fale pelo WhatsApp',
+    text: 'Conte sua queixa e escolha o melhor horário. A resposta é direta, sem formulários.',
+  },
+  {
+    title: 'Avaliação inicial',
+    text: 'Antes de começar, a Daniele conversa sobre seu histórico, suas queixas e possíveis contraindicações.',
+  },
+  {
+    title: 'Sessão individual',
+    text: 'A técnica e a intensidade são ajustadas ao seu conforto, em ambiente reservado.',
+  },
+];
+
+// Depoimentos: ATENÇÃO. Os textos abaixo precisam ser confirmados como avaliações reais.
+// Enquanto googleVerified for false, o site NÃO exibe nota, contagem nem selo "Google",
+// e não publica dados estruturados de avaliação. Depois de confirmar, troque para true,
+// informe a nota e o total reais e preencha SITE.googleProfileUrl em src/seo/site.ts.
 export const reviewsData = {
-  overallRating: "5.0",
-  totalReviews: 54,
+  googleVerified: false,
+  overallRating: '',
+  totalReviews: 0,
   reviews: [
     {
-      name: "Rodrigo Almeida",
-      date: "há 3 dias",
-      text: "Sou atleta de Crossfit e Jiu Jitsu, e a liberação miofascial com a Daniele salvou meu ciclo de treinos. As agulhas (dry needling) tiraram uma dor no meu ombro que já durava meses. Sensacional!",
-      initial: "R"
+      name: 'Rodrigo Almeida',
+      text: 'Sou atleta de Crossfit e Jiu Jitsu, e a liberação miofascial com a Daniele salvou meu ciclo de treinos. As agulhas (dry needling) tiraram uma dor no meu ombro que já durava meses. Sensacional!',
+      initial: 'R',
     },
     {
-      name: "Camila Santos",
-      date: "há 2 semanas",
-      text: "A Daniele é maravilhosa! A liberação miofascial me ajudou absurdamente com as dores que eu estava sentindo na lombar. O ambiente é super acolhedor e relaxante. Recomendo muito!",
-      initial: "C"
+      name: 'Camila Santos',
+      text: 'A Daniele é maravilhosa! A liberação miofascial me ajudou absurdamente com as dores que eu estava sentindo na lombar. O ambiente é super acolhedor e relaxante. Recomendo muito!',
+      initial: 'C',
     },
     {
-      name: "Mariana Oliveira",
-      date: "há 1 mês",
-      text: "Fiz o combo relaxamento e foi a melhor experiência que já tive. Profissional muito atenciosa e mãos de fada. Saí de lá flutuando, a tensão do dia a dia foi embora.",
-      initial: "M"
-    }
-  ]
+      name: 'Mariana Oliveira',
+      text: 'Fiz o combo relaxamento e foi a melhor experiência que já tive. Profissional muito atenciosa e mãos de fada. Saí de lá flutuando, a tensão do dia a dia foi embora.',
+      initial: 'M',
+    },
+  ],
 };
