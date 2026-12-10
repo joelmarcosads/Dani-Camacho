@@ -40,7 +40,7 @@ function businessNode() {
     },
     geo: { '@type': 'GeoCoordinates', latitude: SITE.geo.lat, longitude: SITE.geo.lng },
     hasMap: 'https://www.google.com/maps/search/?api=1&query=' +
-      encodeURIComponent(`Rua Américo Correia da Silva, 33, Três Pontes, Itaboraí - RJ, ${SITE.postalCode}`),
+      encodeURIComponent(`Rua Américo Corrêa da Silva, 33, Três Pontes, Itaboraí - RJ, ${SITE.postalCode}`),
     openingHoursSpecification: [
       {
         '@type': 'OpeningHoursSpecification',

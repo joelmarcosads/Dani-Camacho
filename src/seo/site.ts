@@ -3,12 +3,12 @@
 
 export const SITE = {
   url: 'https://danimassoterapeuta.com.br',
-  brand: 'Daniele Camacho Massoterapia',
+  brand: 'Dani Camacho - Massoterapia e Bem-Estar',
   person: 'Daniele Camacho',
   phone: '+5521974722806',
   phoneDisplay: '(21) 97472-2806',
   whatsapp: '5521974722806',
-  street: 'Rua Américo Correia da Silva, Casa 33, Três Pontes',
+  street: 'Rua Américo Corrêa da Silva, 33 - Três Pontes',
   district: 'Três Pontes',
   city: 'Itaboraí',
   region: 'RJ',
@@ -24,14 +24,14 @@ export const SITE = {
   // Preencher também ativa o link "ver avaliações no Google" e entra no schema (sameAs).
   googleProfileUrl: '',
   ogImage: '/img/og-daniele.jpg',
-  updated: '2026-12-09',
+  updated: '2026-12-10',
 } as const;
 
 export const ADDRESS_LINE = `${SITE.street}, ${SITE.city} - ${SITE.region}, CEP ${SITE.postalCode}`;
 
 export const MAPS_URL =
   'https://www.google.com/maps/search/?api=1&query=' +
-  encodeURIComponent(`Rua Américo Correia da Silva, 33, Três Pontes, Itaboraí - RJ, ${SITE.postalCode}`);
+  encodeURIComponent(`Rua Américo Corrêa da Silva, 33, Três Pontes, Itaboraí - RJ, ${SITE.postalCode}`);
 
 export const DEFAULT_WA_MESSAGE =
   'Olá, Daniele! Vim pelo site e gostaria de agendar uma sessão de massoterapia.';

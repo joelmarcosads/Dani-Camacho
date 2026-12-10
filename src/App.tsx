@@ -38,7 +38,7 @@ export default function App() {
           <Link
             to="/"
             className="font-serif font-bold text-2xl lg:text-3xl tracking-normal text-brand-900 flex items-center gap-1"
-            aria-label="Daniele Camacho Massoterapia - página inicial"
+            aria-label="Dani Camacho - Massoterapia e Bem-Estar - página inicial"
           >
             Daniele<span className="text-brand-800 italic">Camacho</span>
           </Link>
@@ -119,7 +119,7 @@ export default function App() {
 
         <div className="max-w-7xl mx-auto px-6 mt-14 text-center">
           <p className="font-light tracking-wide text-xs mb-2 opacity-60" suppressHydrationWarning>
-            © {new Date().getFullYear()} Daniele Camacho Massoterapia. Todos os direitos reservados.
+            © {new Date().getFullYear()} Dani Camacho - Massoterapia e Bem-Estar. Todos os direitos reservados.
           </p>
           <p className="text-pearl-200/60 text-[10px] mt-6 tracking-widest uppercase">
             Página desenvolvida por:{' '}

@@ -662,7 +662,7 @@ export const routes: RouteInfo[] = [
   {
     path: '/politica-de-privacidade',
     kind: 'legal',
-    title: 'Política de Privacidade | Daniele Camacho Massoterapia',
+    title: 'Política de Privacidade | Dani Camacho - Massoterapia e Bem-Estar',
     description: 'Política de privacidade do site da massoterapeuta Daniele Camacho, em Itaboraí - RJ.',
     index: true,
     priority: 0.2,
@@ -670,7 +670,7 @@ export const routes: RouteInfo[] = [
   {
     path: '/termos-de-uso',
     kind: 'legal',
-    title: 'Termos de Uso | Daniele Camacho Massoterapia',
+    title: 'Termos de Uso | Dani Camacho - Massoterapia e Bem-Estar',
     description: 'Termos de uso do site da massoterapeuta Daniele Camacho, em Itaboraí - RJ.',
     index: true,
     priority: 0.2,
@@ -680,7 +680,7 @@ export const routes: RouteInfo[] = [
 export const notFoundRoute: RouteInfo = {
   path: '/404',
   kind: 'notfound',
-  title: 'Página não encontrada | Daniele Camacho Massoterapia',
+  title: 'Página não encontrada | Dani Camacho - Massoterapia e Bem-Estar',
   description: 'A página que você procura não foi encontrada.',
   index: false,
   priority: 0,
